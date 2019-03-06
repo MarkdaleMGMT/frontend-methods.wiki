@@ -7,7 +7,7 @@ cd /var/www/markdale_frontend
 
 Then run:
 ```
-git pull origin
+git pull origin dev
 npm run start
 ```
 
