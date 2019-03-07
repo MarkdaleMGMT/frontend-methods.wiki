@@ -10,6 +10,7 @@ Then run:
 git pull origin dev
 npm run start
 ```
+dev specified to represent the development branch
 
 Follow the prompted instructions.
 
