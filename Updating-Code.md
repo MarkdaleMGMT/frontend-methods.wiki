@@ -7,10 +7,11 @@ cd /var/www/markdale_frontend
 
 Then run:
 ```
-git pull origin dev
+git pull origin <branch_name>
+```
+```
 npm run start
 ```
-dev specified to represent the development branch
 
 Follow the prompted instructions.
 
