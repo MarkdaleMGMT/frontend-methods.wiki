@@ -22,7 +22,10 @@ git pull origin <branch_name>
 To force updates when there is a large change in code, enter the following commands:
 ```
 git fetch --all
-git reset --hard origin/master
+```
+This retrieves data from the repository.
+Then we want to hard reset whatever we have locally with data from a different branch.
+```
 git reset --hard origin/<branch_name>
 ```
 This essentially forces a git pull and retrieves all data from **&lt;branch\_name&gt;**.
