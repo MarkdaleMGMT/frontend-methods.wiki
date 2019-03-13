@@ -8,8 +8,8 @@ Make sure you are in the <branch_name> branch
 ```text
 git checkout <branch_name>
 ```
+## Regular Updates
 Fetch updates \(objects and references\) from the remote repository **origin**
-
 ```text
 git fetch origin
 ```
@@ -18,6 +18,17 @@ Merge the changes from the branch **&lt;branch\_name&gt;** of remote repository 
 ```
 git pull origin <branch_name>
 ```
+## Force Updates
+To force updates when there is a large change in code, enter the following commands:
+```
+git fetch --all
+git reset --hard origin/master
+git reset --hard origin/<branch_name>
+```
+This essentially forces a git pull and retrieves all data from **&lt;branch\_name&gt;**.
+
+## Running Updated Code 
+ 
 Start npm
 ```
 npm run start
