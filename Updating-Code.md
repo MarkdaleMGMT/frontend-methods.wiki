@@ -30,6 +30,12 @@ git reset --hard origin/<branch_name>
 ```
 This essentially forces a git pull and retrieves all data from **&lt;branch\_name&gt;**.
 
+## Stash
+If you receive any errors pulling, with an error mentioning local changes, run the following command:
+```
+git stash
+```
+
 ## Running Updated Code 
  
 Start npm
