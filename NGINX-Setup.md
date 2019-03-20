@@ -83,7 +83,7 @@ server {
         #...
         root /var/www/html;
         index index.php index.html index.htm index.nginx-debian.html;
-        server_name 159.203.7.30;
+        server_name 142.93.148.141;
         location / {
                 proxy_pass http://localhost:3000;
                 proxy_http_version 1.1;
@@ -91,6 +91,18 @@ server {
                 proxy_set_header Connection ’upgrade’;
                 proxy_set_header Host $host;
                 proxy_cache_bypass $http_upgrade;
+        }
+        location /frontend {
+                proxy_pass http://localhost:3001;
+                proxy_http_version 1.1;
+                proxy_set_header Upgrade $http_upgrade;
+                proxy_set_header Connection ’upgrade’;
+                proxy_set_header Host $host;
+                proxy_cache_bypass $http_upgrade;
+        }
+        location /dashboard {
+                alias /var/www/markdale_frontend;
+                try_files $uri $uri/ /index.html =404;
         }
         location /phpmyadmin {
         }
@@ -106,6 +118,7 @@ server {
         deny all;
         }
 }
+
 ```
 So to do so, using your arrow keys press the down button (or use scroll), until your cursor
 reaches the line that says server{ , below the chunk of comments at the top. Now press
