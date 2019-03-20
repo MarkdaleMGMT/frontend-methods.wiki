@@ -79,8 +79,77 @@ This step prevents a common error that occurs where phpMyAdmin throws a lot erro
 sudo sed -i "s/|\s*\((count(\$analyzed_sql_results\['select_expr'\]\)/| (\1)/g" /usr/share/phpmyadmin/libraries/sql.lib.php
 ```
 
-You should see an empty prompt after the command is executed, indicating that the execution was successful
+You should see an empty prompt after the command is executed, indicating that the execution was successful.
 
+## Database Setup
+Run the following commands seperately, one at a time, to set up the database.
+First, to input MySQL commands enter:
+```
+mysql
+```
+Then to create the control table:
+```
+CREATE TABLE `control` (
+  `clam_miner_rake` decimal(5,2) NOT NULL,
+  `affiliate_rake` decimal(5,2) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=latin1;
+```
+Then insert default values for the control table:
+```
+INSERT INTO `control` (`clam_miner_rake`, `affiliate_rake`) VALUES
+('0.10', '0.10');
+```
+Then to create the transaction table:
+```
+CREATE TABLE `transaction` (
+  `id` int(6) UNSIGNED NOT NULL,
+  `username` varchar(30) NOT NULL,
+  `amount` decimal(20,8) NOT NULL,
+  `transaction_event_id` varchar(36) DEFAULT NULL,
+  `created_by` varchar(30) NOT NULL,
+  `time` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  `transaction_type` varchar(50) NOT NULL,
+  `memo` varchar(500) DEFAULT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=latin1;
+```
+Then to create the user table:
+```
+CREATE TABLE `user` (
+  `username` varchar(30) NOT NULL,
+  `password` varchar(100) NOT NULL,
+  `level` smallint(2) NOT NULL,
+  `last_login` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  `email` varchar(100) NOT NULL,
+  `email_verify_key` varchar(100) NOT NULL,
+  `email_verify_flag` tinyint(1) DEFAULT '0',
+  `email_token` varchar(30) DEFAULT NULL,
+  `email_expire` timestamp NULL DEFAULT NULL,
+  `account_type` varchar(6) NOT NULL,
+  `ledger_account` varchar(10) NOT NULL,
+  `sub_account1` varchar(20) DEFAULT NULL,
+  `sub_account2` varchar(20) DEFAULT NULL,
+  `affiliate` varchar(30) DEFAULT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=latin1;
+```
+Then to set up indexes for each table:
+```
+ALTER TABLE `transaction`
+  ADD PRIMARY KEY (`id`);
+```
+```
+ALTER TABLE `user`
+  ADD PRIMARY KEY (`username`),
+  ADD UNIQUE KEY `username_UNIQUE` (`username`);
+```
+```
+ALTER TABLE `transaction`
+  MODIFY `id` int(6) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=1507;
+```
+
+To finish updating the database, enter:
+```
+exit
+```
 ## Prerequisites
 
 To be able to run the project we need node, npm and git to be installed on the server. If you already have these packages, you may skip this section. 
