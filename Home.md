@@ -1,4 +1,6 @@
 To start developing, follow the instructions in order and click on the wiki links for details.
+The wiki assumes you have set up the server using DigitalOcean's OneClickApp for phpMyAdmin.
+
 ## 1. Setting up the project
 This section sets up the necessary backend for the server.
 [Click Here](https://github.com/MarkdaleMGMT/frontend-methods/wiki/Project-Setup)
