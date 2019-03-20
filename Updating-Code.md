@@ -35,7 +35,10 @@ If you receive any errors pulling, with an error mentioning local changes, run t
 ```
 git stash
 ```
-
+Then pull the updated code again with:
+```
+git pull origin <branch_name>
+```
 ## Running Updated Code 
  
 Start npm
