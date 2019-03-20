@@ -177,52 +177,12 @@ These two servers will communicate with a single MySQL database
 
 ## Run Project Backend
 
-Create 2 directories in your home directory, one for core server  and the other for front-end server code base
+Create a directories in your home directory, one for core server  and the other for front-end server code base
 
 ```text
 cd ~
 mkdir frontend-server
-mkdir core-server
 ```
-
-### Setup Core Server
-
-Navigate to the **core-server** directory and download the source code. The `master` branch contains the stable code for core server
-
-```
-cd core-server
-git clone https://github.com/MarkdaleMGMT/transaction-methods.git .
-git checkout master
-```
-
-Ensure that the server is configured to run on port 3000, this can be verified by looking at the port variable in server.js file
-
-```
-//server.js
-const port = 3000 // port
-```
-
-Install project-related dependencies
-
-```text
-npm install
-```
-
-Start the node server using pm2
-
-```text
-pm2 start server.js
-```
-
-View the logs for the core server
-
-```text
-pm2 log server
-```
-
-Sample output. The server is running on port 3000
-
-![image](https://user-images.githubusercontent.com/8964380/52172063-dc0b7880-2735-11e9-96f5-8bbcdf0d1fca.png)
 
 ### Setup Front-end Server
 
@@ -230,20 +190,19 @@ Navigate to the **frontend-server** directory and download the source code. The 
 
 ```
 cd frontend-server
-git clone https://github.com/MarkdaleMGMT/transaction-methods.git .
-git checkout frontend_apis
+git clone https://github.com/MarkdaleMGMT/frontend-methods.git .
 ```
 
 Install project-related dependencies
 
 ```text
-npm install
+npm run start
 ```
 
 Start the node server using pm2
 
 ```text
-mv server.js frontend_server.js
+cd server
 pm2 start frontend_server.js
 ```
 
