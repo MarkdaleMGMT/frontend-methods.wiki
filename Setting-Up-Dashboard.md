@@ -39,6 +39,14 @@ location /dashboard{
                 alias /var/www/markdale_frontend;
                 try_files $uri $uri/ /index.html =404;
 }
+location /frontend {
+                proxy_pass http://localhost:3001;
+                proxy_http_version 1.1;
+                proxy_set_header Upgrade $http_upgrade;
+                proxy_set_header Connection ’upgrade’;
+                proxy_set_header Host $host;
+                proxy_cache_bypass $http_upgrade;
+}
 ```
 So scroll down and copy and paste the above block as shown in the image.
 
@@ -72,3 +80,53 @@ root@dev-server-markdale:~# sudo systemctl restart nginx
 root@dev-server-markdale:~# 
 ```
 The dashboard should now be hosted on http://server-ip/dashboard
+
+
+### Setup Front-end Server
+
+Navigate to the **frontend-server** directory and download the source code. The `frontend_apis` branch creates the stable code for front-end server
+
+```
+cd frontend-server
+git clone https://github.com/MarkdaleMGMT/frontend-methods.git .
+```
+
+Install project-related dependencies
+
+```text
+npm run start
+```
+
+Start the node server using pm2
+
+```text
+cd server
+pm2 start frontend_server.js
+```
+
+Ensure that the server is configured to run on port 3001, this can be verified by looking at the port variable in frontend_server.js file
+
+```
+//frontend_server.js
+const port = 3001 // port
+```
+
+View the logs for the front-end server
+
+```text
+pm2 log frontend_server
+```
+
+Sample output. The front-end server is running on port 3001
+
+![image](https://user-images.githubusercontent.com/8964380/52172049-a5356280-2735-11e9-86e6-8db89b814537.png)
+
+To view the status of the running servers type the following command 
+
+```text
+pm2 status
+```
+
+You will see an output similar to the screenshot below, which indicates that **frontend\_server** with **ID** **0** and **server** \(core server\) with **ID 1** is **online**. We will need this id to interact with the deployment.
+
+![image](https://user-images.githubusercontent.com/8964380/52172084-51774900-2736-11e9-8f80-2709663fd4b0.png)
