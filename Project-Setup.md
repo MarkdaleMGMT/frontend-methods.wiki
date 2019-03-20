@@ -173,11 +173,12 @@ The application will have a single web-based interface which is connected to two
 * this contains all transaction related APIs \(transaction methods, getting trial balance,etc \)
 * running on port 3000
 
-These two servers will communicate with a single MySQL database 
+These two servers will communicate with a single MySQL database.
+**You will be only developing the frontend server, connection to the backend server will be from API calls to the backend developer.**
 
 ## Run Project Backend
 
-Create a directories in your home directory, one for core server  and the other for front-end server code base
+Create a directories in your home directory for the front-end server code base
 
 ```text
 cd ~
