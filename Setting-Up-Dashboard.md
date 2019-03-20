@@ -15,15 +15,6 @@ Now clone the repo with
 ```
 git clone https://github.com/carllau999/markdale_frontend.git
 ```
-Now enter our cloned repo with:
-```
-cd markdale_frontend
-```
-Then input your server's ip into our frontend files with the following command:
-```
-sed -i 's/localhost:3000/165.227.35.11/g' index.js
-```
-> Note: Replace 165.227.35.11 with your server ip before entering the command
 
 Now we have to configure NGINX to display our dashboard. We can access the config file with the command:
 ```
