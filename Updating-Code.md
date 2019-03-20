@@ -18,7 +18,7 @@ Merge the changes from the branch **&lt;branch\_name&gt;** of remote repository 
 ```
 git pull origin <branch_name>
 ```
-> Note: Currently, updates are on the branch named develop.
+> Note: Currently updates are on the branch named develop.
 
 ## Force Updates
 To force updates when there is a large change in code, enter the following commands:
