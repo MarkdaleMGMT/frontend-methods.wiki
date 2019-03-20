@@ -1,6 +1,28 @@
 To start developing, follow the instructions in order and click on the wiki links for details.
 The wiki assumes you have set up the server using DigitalOcean's OneClickApp for phpMyAdmin.
-
+## Folder Structure
+```
+.
+├── server                 # Code base for frontend server
+      ├── frontend_server  # Express.js handler
+      ├── config           # MySQL database config files
+      ├── app 
+          ├── index        # Route handler 
+          ├── models       # Models used
+              ├── user_model    # Handles user creation and updates
+              ├── email_model   # Handles sending emails
+              ├── control_model # Handles control table
+          ├── frontend     # Code for each api call     
+├── dashboardAdmin         # Admin Dashboard
+├── dashboard              # User Dashboard
+├── index                  # Login Page
+├── preproc                # Preprocessing script to update server ip
+├── signup                 # Sign-up Page
+├── reset_password         # Reset Password Page
+├── forgot_password        # Forgot Password Page
+├── transactions           # Transaction Table for admins and users
+└── README.md
+```
 ## 1. Setting up the project
 This section sets up the necessary backend for the server.
 [Click Here](https://github.com/MarkdaleMGMT/frontend-methods/wiki/Project-Setup)
