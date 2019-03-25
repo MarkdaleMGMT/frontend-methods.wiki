@@ -5,10 +5,8 @@ https://www.coinroster.com/stats.html
 https://bitvol.info/
 
 - objectives
-  - call our APIs and use the results
+  - GET API requests and use the results
   - use chart.js or similar service to create
-
-Use blockcypher's api to return the balance of a specific bitcoin testnet address and also make a payment using testnet bitcoins. Create the program to run from java or nodejs, and upload the code to your github account as a public repo. James must be able to run your program to return the expected results. You can use "testnet bitcoins" to do the challenge by getting coins from a "bitcoin testnet faucet".
 
 here are some things you can do to separate yourself from the pack:
 
