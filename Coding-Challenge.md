@@ -10,10 +10,9 @@ Use a git method to create a feature branch of this repo for your work, then run
 You are being evaluated on the following skills:
 
 - ability to use APIs (GET/POST requests)
-- ability to use chartJS or similar service
-- ability to create dynamic tables
-- ability to work with JavaScript
-- ability to create something functional
+- ability to use chartJS or similar framework
+- ability to create and query tables
+- ability to work with HTML/CSS/JavaScript
 
 here are some things you can do to separate yourself from the pack:
 
