@@ -5,7 +5,13 @@ Create a stats page on the server provided. Display information such as the numb
 - https://www.coinroster.com/stats.html
 - https://bitvol.info/
 
-Use a git method to create a feature branch of this repo for your work, then run your branch on the server provided.
+Use a git method to create a feature branch of this repo for your work, then run your branch on the server provided. Please use the documentation found in our transaction-methods repo.
+
+You are being evaluated on the following skills:
+
+- ability to use APIs (GET requests)
+- ability to use chartJS or similar service
+- ability to work with JavaScript
 
 here are some things you can do to separate yourself from the pack:
 
