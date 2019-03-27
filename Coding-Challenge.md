@@ -5,7 +5,7 @@ Create a stats page on the server provided. Display information such as the numb
 - https://www.coinroster.com/stats.html
 - https://bitvol.info/
 
-Use a git method to create a feature branch of this repo for your work, then run your branch on the server provided. Please use the documentation found in our transaction-methods repo for guidance. Your work must be responsive and mobile friendly, feel free to build off the framework we're already using, or create your own.
+Use a git method to create a feature branch of this repo for your work, then run your branch on the server provided. Please use the documentation found in our [transaction-methods](https://github.com/MarkdaleMGMT/transaction-methods/wiki) repo for guidance. Your work must be responsive and mobile friendly, feel free to build off the framework we're already using, or create your own.
 
 You are being evaluated on the following skills:
 
