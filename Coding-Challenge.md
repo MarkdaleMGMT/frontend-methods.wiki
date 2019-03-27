@@ -1,3 +1,5 @@
+create a repo on their own profile
+
 Create a stats page on the server provided. Display information such as the number of users (and change over time), balances/history, yield (income / balance), or any other statistics you think might be relevant and/or fun. Here are some examples you can use for inspiration:
 
 - https://www.alexa.com/siteinfo/bitfinex.com
