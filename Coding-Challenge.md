@@ -1,6 +1,6 @@
-create a repo on their own profile
+Use the API documentation provided to create a stats page that displays information such as the number of users (and change over time), balances/history, yield (income / balance), or any other statistics you think might be relevant and/or fun. Create a public repo on your github profile 
 
-Use the API documentation provided to create a stats page that displays information such as the number of users (and change over time), balances/history, yield (income / balance), or any other statistics you think might be relevant and/or fun. Here are some examples you can use for inspiration:
+Here are some examples you can use for inspiration:
 
 - https://www.alexa.com/siteinfo/bitfinex.com
 - https://just-dice.com/ (stats tab)
