@@ -13,7 +13,7 @@ root@dev-server-markdale:/var/www#
 ```
 Now clone the repo with
 ```
-git clone https://github.com/carllau999/markdale_frontend.git
+git clone https://github.com/MarkdaleMGMT/frontend-methods.git
 ```
 
 Now we have to configure NGINX to display our dashboard. We can access the config file with the command:
