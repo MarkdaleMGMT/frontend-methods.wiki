@@ -13,7 +13,9 @@ root@dev-server-markdale:/var/www#
 ```
 Now clone the repo with
 ```
-git clone https://github.com/MarkdaleMGMT/frontend-methods.git
+mkdir markdale_frontend
+cd markdale_frontend
+git clone https://github.com/MarkdaleMGMT/frontend-methods.git .
 ```
 
 Now we have to configure NGINX to display our dashboard. We can access the config file with the command:
@@ -27,7 +29,7 @@ Which should prompt the terminal to open up the below file:
 Now we want to add the following block to the config file within the server block
 ```
 location /dashboard{
-                alias /var/www/frontend-methods;
+                alias /var/www/markdale_frontend;
                 try_files $uri $uri/ /index.html =404;
 }
 location /frontend {
@@ -79,7 +81,7 @@ The dashboard should now be hosted on http://server-ip/dashboard
 Follow the set up instructions
 
 ```text
-cd /var/www/frontend-methods
+cd /var/www/markdale_frontend
 npm run start
 ```
 
