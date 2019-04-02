@@ -27,7 +27,7 @@ Which should prompt the terminal to open up the below file:
 Now we want to add the following block to the config file within the server block
 ```
 location /dashboard{
-                alias /var/www/markdale_frontend;
+                alias /var/www/frontend-methods;
                 try_files $uri $uri/ /index.html =404;
 }
 location /frontend {
@@ -75,16 +75,11 @@ The dashboard should now be hosted on http://server-ip/dashboard
 
 ### Setup Front-end Server
 
-Navigate to the **frontend-server** directory and download the source code. The `frontend_apis` branch creates the stable code for front-end server
-
-```
-cd frontend-server
-git clone https://github.com/MarkdaleMGMT/frontend-methods.git .
-```
 
 Install project-related dependencies
 
 ```text
+cd /var/www/markdale_frontend
 npm run start
 ```
 
