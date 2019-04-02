@@ -76,17 +76,16 @@ The dashboard should now be hosted on http://server-ip/dashboard
 ### Setup Front-end Server
 
 
-Install project-related dependencies
+Follow the set up instructions
 
 ```text
-cd /var/www/markdale_frontend
+cd /var/www/frontend-methods
 npm run start
 ```
 
 Start the node server using pm2
 
 ```text
-cd server
 pm2 start frontend_server.js
 ```
 
