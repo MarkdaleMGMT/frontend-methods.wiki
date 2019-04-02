@@ -329,7 +329,7 @@ Which should show a chunk of downloading messages.
 Then pull the repo with the following and hit enter:
 
 ```
-git clone https://github.com/MarkdaleMGMT/transaction-methods.git
+git clone https://github.com/MarkdaleMGMT/frontend-methods.git
 ```
 
 There will be a prompt to enter your username and password for your GitHub account, so
@@ -337,7 +337,7 @@ enter those respectively. Thus, your console should look as such:
 
 ```
 root@phpmyadmin-s-1vcpu-1gb-tor1-01:~# git clone
-https://github.com/MarkdaleMGMT/transaction-methods.git
+https://github.com/MarkdaleMGMT/frontend-methods.git
 Cloning into ’transaction-methods’...
 Username for ’https://github.com’: carllau999
 Password for ’https://carllau999@github.com’:
