@@ -91,7 +91,7 @@ Now press **control + k**, and everything should delete leaving you with the fol
 <img src="https://user-images.githubusercontent.com/40908164/50379636-ca09c680-061c-11e9-80b1-80393f8128e3.png" width="600px" alt="image3">
 
 Then copy and paste the below configurations.
-We want the file to look like the following below (the method will be shown below):
+We want the file to look like the following below:
 ```
 server {
         listen 80 default_server;
