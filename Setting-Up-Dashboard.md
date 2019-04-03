@@ -26,7 +26,9 @@ Which should prompt the terminal to open up the below file:
 
 <img width="500" alt="image1" src="https://user-images.githubusercontent.com/40908164/51008126-66d2cc00-1518-11e9-985b-1c545770fc62.png">
 
-Now we want to add the following block to the config file within the server block
+Now we want to add the following block to the config file within the server block.
+Scroll down and copy and paste the below block as shown in the image.
+
 ```
 location /dashboard{
                 alias /var/www/markdale_frontend;
@@ -41,7 +43,6 @@ location /frontend {
                 proxy_cache_bypass $http_upgrade;
 }
 ```
-So scroll down and copy and paste the above block as shown in the image.
 
 <img width="500" alt="image2" src="https://user-images.githubusercontent.com/40908164/51008226-ebbde580-1518-11e9-96ef-085e75cfa0c0.png">
 
