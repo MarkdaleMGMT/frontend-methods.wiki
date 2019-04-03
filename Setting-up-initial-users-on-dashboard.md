@@ -8,3 +8,7 @@ Since users can only sign up through the dashboard with a referral code, we must
 5. Now click go, this will create the new user.
 6. Then go to the actual dashboard and go through the sign up process and use the referral code 21232.
 7. After you signed up a new user, remove the original admin user using phpMyAdmin by clicking delete on the user's row.
+
+
+## Setting up an admin user
+We can do this by simply heading over to the user table page on phpMyAdmin, and then find the row of the user you want to make an admin, and change their level to 0.
