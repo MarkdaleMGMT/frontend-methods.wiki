@@ -74,6 +74,23 @@ server {
   }
 }
 ```
+
+We want to update the config file. To do so, use your arrow keys press the down button (or use scroll), until your cursor reaches the line that says server{ , below the chunk of comments at the top. Now press
+**control + shift + 6**.
+
+Now at the bottom of the screen, it should say **[Mark Set]**.
+
+Now scroll down, or press the down arrow key, and you should see the lines being highlighted
+as you scroll down.
+Then, scroll all the way to the bottom of the file, and it should look like this:
+
+<img src="https://user-images.githubusercontent.com/40908164/50379628-a0509f80-061c-11e9-93c6-e3affcd705cc.png" width="600px" alt="image2">
+
+Now press **control + k**, and everything should delete leaving you with the following below:
+
+<img src="https://user-images.githubusercontent.com/40908164/50379636-ca09c680-061c-11e9-80b1-80393f8128e3.png" width="600px" alt="image3">
+
+Then copy and paste the below configurations.
 We want the file to look like the following below (the method will be shown below):
 ```
 server {
@@ -108,24 +125,7 @@ server {
 }
 
 ```
-So to do so, using your arrow keys press the down button (or use scroll), until your cursor
-reaches the line that says server{ , below the chunk of comments at the top. Now press
-**control + shift + 6**.
-
-Now at the bottom of the screen, it should say **[Mark Set]**.
-
-Now scroll down, or press the down arrow key, and you should see the lines being highlighted
-as you scroll down.
-Then, scroll all the way to the bottom of the file, and it should look like this:
-
-<img src="https://user-images.githubusercontent.com/40908164/50379628-a0509f80-061c-11e9-93c6-e3affcd705cc.png" width="600px" alt="image2">
-
-Now press **control + k**, and everything should delete leaving you with the following below:
-
-<img src="https://user-images.githubusercontent.com/40908164/50379636-ca09c680-061c-11e9-80b1-80393f8128e3.png" width="600px" alt="image3">
-
-Then copy and paste the above code of what we want the file to look like into the terminal.
-
+It should end up looking like this.
 ![image](https://user-images.githubusercontent.com/8964380/51957404-8d01d280-2419-11e9-9691-4f3d1c49d220.png)
 
 
