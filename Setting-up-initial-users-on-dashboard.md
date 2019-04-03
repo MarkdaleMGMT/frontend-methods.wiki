@@ -12,3 +12,6 @@ Since users can only sign up through the dashboard with a referral code, we must
 
 ## Setting up an admin user
 We can do this by simply heading over to the user table page on phpMyAdmin, and then find the row of the user you want to make an admin, and change their level to 0.
+
+## Setting up a rake user
+We can do this by simply heading over to the user table page on phpMyAdmin, and then find the row of the user you want to make an admin, and change their level to 0.
