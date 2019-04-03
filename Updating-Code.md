@@ -54,6 +54,12 @@ npm run start
 ```
 Then follow the prompted instructions.
 
+Now update the database config file with
+```
+sudo nano mysql.js
+```
+And update the file accordingly.
+
 ## Running Updated Code 
  
 Start npm
