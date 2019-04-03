@@ -33,7 +33,14 @@ git reset --hard origin/<branch_name>
 This essentially forces a git pull and retrieves all data from **&lt;branch\_name&gt;**.
 
 ## Stash
-If you receive any errors pulling, with an error mentioning local changes, run the following command:
+If you receive any errors pulling, with an error mentioning local changes, like below:
+```
+error: Your local changes to the following files would be overwritten by merge:
+	dashboardAdmin.js
+Please commit your changes or stash them before you merge.
+Aborting
+```
+Then run the following command:
 ```
 git stash
 ```
@@ -41,13 +48,18 @@ Then pull the updated code again with:
 ```
 git pull origin <branch_name>
 ```
+> Note: You **MUST** run the following line afterwards:
+```
+npm run start
+```
+Then follow the prompted instructions.
+
 ## Running Updated Code 
  
 Start npm
 ```
 npm run start
 ```
-
 Follow the prompted instructions.
 
 Finally run:
