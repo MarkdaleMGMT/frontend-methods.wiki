@@ -85,6 +85,12 @@ Follow the set up instructions
 cd /var/www/markdale_frontend
 npm run start
 ```
+Now we want to connect our frontend APIs to the database, so we have to update the config.js file. So lets open our mySQL configs with:
+```
+sudo nano mysql.js
+```
+Then in the text editor replace the host field with your **server ip**, replace the user field with the mySQL username you created (normally **app**), replace the password field with your mySQL password, and replace the database field with the database name (normally **live**). 
+> Note: For all fields mentioned above besides the host field, ensure there are quotations marks around the value you input. i.e the username looks like username: 'app'
 
 Start the node server using pm2
 
