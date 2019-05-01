@@ -239,6 +239,8 @@ sudo nano /etc/php/7.2/fpm/php.ini
 Similar to before, a text editor will appear, then scroll down until you see Paths and Directories
 as shown:
 
+> Note: To find 'Paths and Directories' in the file, Press Ctrl + W, type in search string (e.g. Paths and Directories) and hit Enter. This will take you to the first occurrence of the search string.
+
 <img src="https://user-images.githubusercontent.com/40908164/50379695-3c2edb00-061e-11e9-9e39-d9a91bc7b9c9.png" width="600px" alt="image6">
 
 Then change the line that says **;cgi.fix pathinfo=1** to **cgi.fix pathinfo=0**, _removing_ the ; symbol.
