@@ -87,7 +87,7 @@ npm run start
 ```
 Now we want to connect our frontend APIs to the database, so we have to update the config.js file. So lets open our mySQL configs with:
 ```
-sudo nano mysql.js
+sudo nano server/config/components/mysql.js
 ```
 Then in the text editor replace the host field with your **server ip**, replace the user field with the mySQL username you created (normally **app**), replace the password field with your mySQL password, and replace the database field with the database name (normally **live**). 
 > Note: For _all fields_ mentioned above **besides** the host field, ensure there are quotations marks around the value you input. i.e the username looks like username: 'app'
