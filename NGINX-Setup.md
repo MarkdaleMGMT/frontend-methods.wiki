@@ -243,7 +243,7 @@ as shown:
 
 <img src="https://user-images.githubusercontent.com/40908164/50379695-3c2edb00-061e-11e9-9e39-d9a91bc7b9c9.png" width="600px" alt="image6">
 
-Then change the line that says **;cgi.fix pathinfo=1** to **cgi.fix pathinfo=0**, _removing_ the ; symbol.
+Then change the line that says **;cgi.fix_pathinfo=1** to **cgi.fix_pathinfo=0**, _removing_ the ; symbol.
 So it should look like this, where the cursor is:
 
 <img src="https://user-images.githubusercontent.com/40908164/50379697-5f598a80-061e-11e9-98ad-9efcea21c767.png" width="600px" alt="image7">
