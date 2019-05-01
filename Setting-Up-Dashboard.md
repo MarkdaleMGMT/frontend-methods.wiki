@@ -94,11 +94,14 @@ Then in the text editor replace the host field with your **server ip**, replace 
 
 Then press **control + x** to save and leave the text editor.
 
+Go into the server directory
+```
+cd server
+```
 
-Start the node server using pm2
-
-```text
-pm2 start frontend_server.js
+Install project dependencies
+```
+npm install
 ```
 
 Ensure that the server is configured to run on port 3001, this can be verified by looking at the port variable in frontend_server.js file
@@ -107,6 +110,13 @@ Ensure that the server is configured to run on port 3001, this can be verified b
 //frontend_server.js
 const port = 3001 // port
 ```
+
+Start the node server using pm2
+
+```text
+pm2 start frontend_server.js
+```
+
 
 View the logs for the front-end server
 
