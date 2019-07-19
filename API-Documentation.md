@@ -1,1 +1,1 @@
-Frontend API Documentation can be found here: [https://documenter.getpostman.com/view/4429389/S1EUvwcK](https://documenter.getpostman.com/view/1176933/SVSLrU7M?version=latest)
+Frontend API Documentation can be found here: [https://documenter.getpostman.com/view/1176933/SVSLrU7M](https://documenter.getpostman.com/view/1176933/SVSLrU7M)
